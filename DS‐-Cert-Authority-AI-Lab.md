@@ -40,4 +40,19 @@ Will now display **root@ca-daniel private**
 **cakey.pem is the CA’s private key**
 ***
 # Phase 2: Create Certificate Authority
-## Still on Host 2 (CA server):
+### Still on Host 2 (CA server):
+* cd ~/CA
+* openssl req -x509 -new -nodes -key private/cakey.pem -sha256 -days 3650 -out cacert.pem
+
+Breakdown of command: 
+<img width="1098" height="401" alt="image" src="https://github.com/user-attachments/assets/0dc00f3f-50f8-49e0-82aa-3f9ea5152775" />
+
+***
+When prompted for info, enter:
+
+* Organization Name: Joyce310
+* Organizational Unit: Joyce310
+* Common Name: Joyce310
+
+**This creates cacert.pem → the public root CA certificate**
+***
