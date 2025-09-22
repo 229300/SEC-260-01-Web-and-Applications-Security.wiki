@@ -1,0 +1,37 @@
+On Rocky Linux 2 VM
+
+Login to daniel --> Type: daniel --> Password: In Phone Notes
+
+Should display: daniel@ca-daniel
+***
+
+### Move into a secure directory for keys
+Go into root: Type: sudo -i
+
+Type: cd /etc/pki/tls/private
+
+
+Should look like:
+<img width="439" height="88" alt="image" src="https://github.com/user-attachments/assets/0bbc3ffc-9413-4b7f-83c2-460d2a2c98e2" />
+***
+
+
+### Generate private key for web server (with password)
+Type: openssl genrsa -aes128 -out websrv.key 2048
+
+***
+You will be prompted to "Enter PEM pass phrase" --> Same as passwd for daniel
+
+Will now display **root@ca-daniel private**
+***
+### Make CA directories
+* mkdir -p ~/CA/{certs,crl,newcerts,private}
+* chmod 700 ~/CA/private
+* touch ~/CA/index.txt
+* echo 1000 > ~/CA/serial
+***
+### Generate private key for CA
+* cd ~/CA/private
+* openssl genrsa -out cakey.pem 4096
+* chmod 600 cakey.pem
+***
