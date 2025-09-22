@@ -3,9 +3,9 @@
 ***
 
 ***
-Objective
+# Objective
 
-Set up a Certificate Authority (CA) using OpenSSL on two Linux virtual machines (VMs):
+## Set up a Certificate Authority (CA) using OpenSSL on two Linux virtual machines (VMs):
 
 Web Server (Kali Linux) – IP: 10.0.17.21, user: champuser
 
