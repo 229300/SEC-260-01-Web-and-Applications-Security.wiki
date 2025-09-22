@@ -56,3 +56,18 @@ When prompted for info, enter:
 
 **This creates cacert.pem → the public root CA certificate**
 ***
+# Phase 3: Create CSR on Web Server
+**Back on Host 1 (cd /etc/pki/tls/private)**
+
+cd /etc/pki/tls/private
+
+openssl req -new -key websrv.key -out websrv.csr
+***
+Generates a CSR (Certificate Signing Request)
+
+Must use Joyce310 for Organization Name, Organizational Unit, Common Name.
+
+This produces websrv.csr
+***
+# Phase 4: Transfer CSR to CA
+From Web Server to CA
