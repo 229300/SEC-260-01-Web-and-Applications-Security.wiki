@@ -40,3 +40,4 @@ Will now display **root@ca-daniel private**
 **cakey.pem is the CA’s private key**
 ***
 # Phase 2: Create Certificate Authority
+## Still on Host 2 (CA server):
