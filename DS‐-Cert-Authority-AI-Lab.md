@@ -1,10 +1,10 @@
-On Rocky Linux 2 VM
+## On Rocky Linux 2 VM
 
 Login to daniel --> Type: daniel --> Password: In Phone Notes
 
 Should display: daniel@ca-daniel
 ***
-
+# Phase 1: Generate Keys on Both Hosts
 ### Move into a secure directory for keys
 Go into root: Type: sudo -i
 
@@ -34,4 +34,9 @@ Will now display **root@ca-daniel private**
 * cd ~/CA/private
 * openssl genrsa -out cakey.pem 4096
 * chmod 600 cakey.pem
+
+**Creates the directory structure OpenSSL expects for a CA**
+
+**cakey.pem is the CA’s private key**
 ***
+# Phase 2: Create Certificate Authority
