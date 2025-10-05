@@ -53,5 +53,5 @@ Login to **champuser** --> password: Ch@mpl@1n!25
 * sudo dnf config-manager --set-enabled crb
 * sudo dnf update -y (takes a awhile)
 * sudo dnf install -y lynx
-* sudo http://10.0.17.14
+* sudo lynx http://10.0.17.14
 
