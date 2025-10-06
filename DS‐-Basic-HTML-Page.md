@@ -8,4 +8,4 @@
 <img width="373" height="420" alt="image" src="https://github.com/user-attachments/assets/cde23a5f-eb4d-4998-b071-30ac39534d26" />
 
 ### Web browser
-Go to Linux and type
+Go to Linux and type IP of Rocky VM
