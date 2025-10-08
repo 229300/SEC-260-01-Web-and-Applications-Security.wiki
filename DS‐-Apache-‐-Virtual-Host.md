@@ -33,7 +33,7 @@ If you prefer using a text editor, you could instead do:
 * sudo vi /etc/httpd/conf.d/scott.com.conf
 
 Should look like:
-<img width="524" height="219" alt="image" src="https://github.com/user-attachments/assets/0c7ae624-ae5d-4d0f-a23b-2fdae4cc38ad" />
+<img width="496" height="204" alt="image" src="https://github.com/user-attachments/assets/5be8270f-8019-4224-94e3-0ffcd624c135" />
 
 ### Restart Apache/HTTPD
 * sudo systemctl restart httpd
@@ -44,6 +44,23 @@ Should look like:
 * echo "Hello from daniel.com" | sudo tee /var/www/vhosts/daniel.com/html/index.html
 
 ### Create Apache configuration file for Second Virtual host (first name)
-* sudo vi /etc/httpd/conf.d/scott.com.conf
+* sudo vi /etc/httpd/conf.d/daniel.com.conf
 
 Should look like:
+<img width="499" height="209" alt="image" src="https://github.com/user-attachments/assets/3c337c2f-993b-4c22-b06d-2ccfff982bf2" />
+
+### Restart Apache/HTTPD Again
+* sudo systemctl restart httpd
+* sudo systemctl status httpd
+
+### Connect to the different sites and Power up Windows VM
+
+### Editing Host File 
+
+You can update the DNS names in the local Hosts file:
+
+On Kali: Edit the /etc/hosts file
+
+On Windows: C:\Windows\System32\drivers\etc\hosts
+
+(On Kali) * sudo vi /etc/hosts
