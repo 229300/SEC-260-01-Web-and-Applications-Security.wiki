@@ -74,3 +74,19 @@ Should look like:
 <img width="797" height="718" alt="image" src="https://github.com/user-attachments/assets/91aa9301-23b0-434a-85b8-72ba05e3c6db" />
 
 
+### Telnet both first & last websites after installing it as needed
+
+* scott.com should look like:
+<img width="465" height="522" alt="image" src="https://github.com/user-attachments/assets/b3b00264-a31c-4c7c-a312-d9e8b0c2000d" />
+
+* daniel.com should look like:
+<img width="440" height="521" alt="image" src="https://github.com/user-attachments/assets/8ce5e9ab-085b-4693-8820-01a3d19371f7" />
+
+***
+
+### Cat
+* cat /etc/httpd/conf.d/scott.com.conf
+* cat /etc/httpd/conf.d/daniel.com.conf
+
+Should look like: 
+<img width="629" height="498" alt="image" src="https://github.com/user-attachments/assets/f0fbbdfa-43f8-4800-a9dd-f0b9632e39a9" />
