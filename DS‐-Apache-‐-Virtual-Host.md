@@ -61,6 +61,16 @@ You can update the DNS names in the local Hosts file:
 
 On Kali: Edit the /etc/hosts file
 
+* sudo vi /etc/hosts (On Kali)
+
+Should look like:
+<img width="705" height="571" alt="image" src="https://github.com/user-attachments/assets/0ce5579c-338b-4a3f-994c-b355c60acecc" />
+
 On Windows: C:\Windows\System32\drivers\etc\hosts
 
-(On Kali) * sudo vi /etc/hosts
+* Navigate to the path and open **hosts** with notepad as administrator 
+
+Should look like:
+<img width="797" height="718" alt="image" src="https://github.com/user-attachments/assets/91aa9301-23b0-434a-85b8-72ba05e3c6db" />
+
+
