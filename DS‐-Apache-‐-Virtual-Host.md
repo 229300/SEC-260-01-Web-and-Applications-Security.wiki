@@ -90,3 +90,10 @@ Should look like:
 
 Should look like: 
 <img width="629" height="498" alt="image" src="https://github.com/user-attachments/assets/f0fbbdfa-43f8-4800-a9dd-f0b9632e39a9" />
+
+* cat /var/www/vhosts/scott.com/html/index.html
+* cat /var/www/vhosts/daniel.com/html/index.html
+
+Should look like:
+<img width="1249" height="281" alt="image" src="https://github.com/user-attachments/assets/d3933abf-4353-4926-acf3-2b155eebfab6" />
+
