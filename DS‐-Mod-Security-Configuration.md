@@ -35,3 +35,11 @@ Rename /etc/httpd/conf.d/welcome.conf to something that does not end in "conf" s
 * mv — the move (rename) command.
 * welcome.conf — the current filename.
 * welcome.conf.bak — the new name (does not end in .conf).
+
+## 1. Download & Installation
+Install Mod_Security package
+
+* sudo dnf install mod_security -y
+
+This will install the mod_security on my server. Now I need to configure it on my server
+
