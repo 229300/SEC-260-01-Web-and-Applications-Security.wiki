@@ -84,9 +84,24 @@ Should see **modsecurity.d**
 Should look like:
 <img width="514" height="78" alt="image" src="https://github.com/user-attachments/assets/e94813fb-25f9-43a4-85a7-534b3bb323b3" />
 
+**And we can also verify that the log file was created at /var/log/httpd/modsec_audit.log**
+
+* ls -l /var/log/httpd/modsec_audit.log
+
 ## 4a. Core Ruleset Configuration
 I can get the custom rule sets from the official repo. These rule sets are automatically symlinked to the activated rules and are made effective on install by default
 
 * cd ..
 * cd conf.d
 * sudo dnf -y install mod_security_crs
+
+Now I review the directory /etc/httpd/modsecurity.d/activated_rules to make sure that the rules were loaded.
+
+## 4b. Core Ruleset Modification
+Go to /etc/httpd/modsecurity.d/activated_rules and do the following:
+
+* cd /etc/httpd/modsecurity.d/activated_rules
+* vi modsecurity_crs_21_protocol_anomalies.conf
+
+Find and comment out (#) the rule to "Check that the host header is not an IP address" 
+
