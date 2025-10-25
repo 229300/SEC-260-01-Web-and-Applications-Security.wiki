@@ -9,6 +9,8 @@ Monitor the modsec_audit.log in the /var/log/httpd folder:
 
 * In Apache (Rocky VM 1) type: sudo tail -f /var/log/httpd/modsec_audit.log
 
+##### A request section showing your encoded <script> payload in ARGS or REQUEST_URI, tied to the matched 941 rule
+
 Should be able to see:
 <img width="1419" height="886" alt="image" src="https://github.com/user-attachments/assets/5a2ecf03-5a97-48cf-a536-96bed0f54752" />
 
@@ -23,7 +25,12 @@ Monitor the modsec_audit.log in the /var/log/httpd folder
 
 * In Windows VM Browser- http://10.0.17.151/?../../boot
 
+##### The block is typically triggered by CRS’s LFI/path traversal rules in the 930 rule group, which cover patterns like /../ and encoded variants
+
 Should look like:
-<img width="1418" height="885" alt="image" src="https://github.com/user-attachments/assets/9b22c45c-470f-403e-af2e-adbab0d62792" />
+<img width="1417" height="889" alt="image" src="https://github.com/user-attachments/assets/77ad3e9c-4c35-4b90-a1b2-bc85d1cd4a6d" />
+
 
 As you can see Mod Security blocks request as it contains directory traversal.
+
+
