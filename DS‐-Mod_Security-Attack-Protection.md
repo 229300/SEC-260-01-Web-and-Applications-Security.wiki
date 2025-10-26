@@ -34,5 +34,7 @@ Should look like:
 As you can see Mod Security blocks request as it contains directory traversal.
 
 ### Telnet web client:
+<img width="730" height="429" alt="image" src="https://github.com/user-attachments/assets/97dab36d-0508-4202-a18f-5bc8ca70c661" />
+
 
 
