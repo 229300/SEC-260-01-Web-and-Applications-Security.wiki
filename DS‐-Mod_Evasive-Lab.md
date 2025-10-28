@@ -44,3 +44,4 @@ Syntax OK:
 ### Test from another VM (Windows/Kali):
 
 Browser: open http://10.0.17.151/, then press Ctrl+R or click refresh multiple times quickly.
+
