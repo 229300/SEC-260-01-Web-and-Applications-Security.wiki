@@ -67,7 +67,9 @@ Looks like:
 * In IIS Manager on my new webiste (mushu) double-click Authentication
 * On the Authentication page, select Anonymous Authentication
 * In the Actions pane, click Edit to set the security principal (user credentials)
-* In the Edit Anonymous Authentication Credentials dialog box, **select Application pool identity**. By default, this identity is the IUSR account.
+* In the Edit Anonymous Authentication Credentials dialog box, **select Application pool identity**. 
+
+### **By default, this identity is the IUSR account.**
 * Click OK
 
 Looks like: 
@@ -99,3 +101,16 @@ Looks like:
 
 Inside looks like: 
 <img width="1418" height="1068" alt="image" src="https://github.com/user-attachments/assets/783ae192-1223-4ae1-8a93-fad85b035442" />
+
+## VI. Lab Questions:
+1. What is the default user account that runs IIS?
+
+**IUSR is the default user account.**
+
+2. Where is the path of the default location for websites with IIS?
+
+**C:\inetpub\wwwroot​**
+
+3. What is the default path for web server logs?
+
+**C:\inetpub\logs\LogFiles\**
