@@ -1,6 +1,6 @@
 ## IIS Install and Configuration
 
-# How to install Server Manager
+### How to install Server Manager
 Using Computer Management
 Right-click the Windows logo on your taskbar and select Computer Management.​
 
