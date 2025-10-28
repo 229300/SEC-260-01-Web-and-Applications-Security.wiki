@@ -19,3 +19,42 @@ Install RSAT to get Server Manager: Settings > Apps > Optional features > Add an
 
 RSAT is only supported on Pro, Enterprise, or Education; it will not install on Home editions regardless of activation, which is the most common reason Server Manager doesn’t show
 
+
+***
+
+
+# After Assignment Instructions Changed
+
+## I. Install IIS on Windows Client
+* Type control panel in Windows search bar
+* Then click Programs
+* At Programs and Features, click Turn Windows features on or off. A new pop up window will open
+* Then at the Windows Features pop up screen, locate Internet Information Services and click the check box beside it. This will check the default sub-features
+* To select & features, click the + sign beside Internet Information Services, confirm Web Management Tools/IIS Management Console. Leave defaults, and then click OK
+* When the installation is completed click Close
+* Type IIS in Windows Search and launch the IIS Manager
+
+To verify that IIS installed successfully, enter the following into a web browser on the Windows host:
+
+* http://10.0.17.91
+
+You should see the default IIS Welcome page.
+
+##### I originally loaded my Apache's basic html page because the proxy was set to 10.0.17.151 on port 80.  So I got rid of it, and it loaded as it should.
+
+Looks Like: 
+<img width="1418" height="1065" alt="image" src="https://github.com/user-attachments/assets/85ad9e37-038b-4298-9641-d26cd9e1faf0" />
+
+## II. Add a Website to IIS
+* Open IIS Manager
+* In the Connections pane, right-click the Sites node in the tree under the server name, and then click Add Website.
+* In the Add Website dialog box, enter a friendly name for your website in the Site name box
+* In the Physical path box or click the browse button (…) to navigate the file system
+* Browse to c:\inetpub and Make a New Folder called SEC260Site
+* Where it says Binding leave the defaults it should be on Port 80
+* Check "Start Website Immediately" and click OK
+
+Looks like: 
+<img width="802" height="933" alt="image" src="https://github.com/user-attachments/assets/13d2eaa8-9146-4383-b3a9-5e3c2f9ba6b7" />
+
+
