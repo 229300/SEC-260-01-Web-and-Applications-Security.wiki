@@ -113,4 +113,4 @@ Inside looks like:
 
 3. What is the default path for web server logs?
 
-**C:\inetpub\logs\LogFiles\**
+***C:\inetpub\logs\LogFiles\***
