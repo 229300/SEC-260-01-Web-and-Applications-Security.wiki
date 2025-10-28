@@ -57,4 +57,10 @@ Looks Like:
 Looks like: 
 <img width="802" height="933" alt="image" src="https://github.com/user-attachments/assets/13d2eaa8-9146-4383-b3a9-5e3c2f9ba6b7" />
 
+* Accept warning for duplicate binding - this means that our new site will be used instead of the default site
+* In IIS Manager click Default Website and look to the right, under Manage Website click "Stop"
+* Then, Highlight my new website (mushu) and click "Start"
+
+## III. Configure Anonymous Authentication
+##### Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users.
 
