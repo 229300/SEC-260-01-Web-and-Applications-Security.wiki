@@ -161,5 +161,3 @@ On Web Server (Kali Linux):
 
 
 ✅ Save Point Reached: All keys and certificates are created and verified.
-
-ChatGPT Link: https://chatgpt.com/share/69010bdd-51f0-800d-9841-52cb9f570951
