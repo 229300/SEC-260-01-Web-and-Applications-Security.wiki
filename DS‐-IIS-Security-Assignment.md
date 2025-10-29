@@ -35,4 +35,44 @@ Pics of Success:
 
 ***
 
-2) 
+2) Harden Request Filtering (block risky extensions/verbs)
+
+* In IIS Manager, select mushu > double‑click Request Filtering > File Name Extensions tab > Actions: Deny File Name Extension…; add exe, bat, cmd, ps1, config (repeat for each)
+
+Looks Like:
+<img width="1046" height="724" alt="image" src="https://github.com/user-attachments/assets/6f75be13-a581-4313-9f4c-683249809bde" />
+
+* Click the arrow until the Verbs tab > Actions: Deny Verb…; add TRACE, TRACK, DEBUG; OK; ensure only GET, HEAD, POST are allowed if your app needs no others
+* Reload the site
+
+Looks Like:
+<img width="1043" height="718" alt="image" src="https://github.com/user-attachments/assets/965b9db2-c338-40b2-b135-c9b27932954c" />
+
+***
+
+3) Strengthen logging (enable site logging and key fields)
+* In IIS Manager, select mushu > Logging; ensure Format = W3C and Directory = C:\inetpub\logs\LogFiles; click Select Fields… 
+
+Most of it is checked but add:
+
+* check host, bytes sent/received; OK; Apply
+
+Looks like: 
+<img width="815" height="432" alt="image" src="https://github.com/user-attachments/assets/4ebfaa0f-4ce6-43b2-8387-88a719a411ec" />
+
+* Apply Changes
+***
+
+4) Enable HSTS to enforce HTTPS on clients
+
+* In IIS Manager, select Sites > mushu > open HTTP Response Headers
+* Actions > Add… Name: Strict-Transport-Security; Value: max-age=31536000; includeSubDomains
+* Click OK
+* Test by browsing https://10.0.17.91 and **checking response headers** (f12, Network, Click IP) for Strict-Transport-Security
+
+While HSTS is Enabled Response Header looks like (What I want): 
+<img width="1409" height="1063" alt="image" src="https://github.com/user-attachments/assets/b8481437-d87b-46ae-91e0-3d585eb5ab16" />
+
+
+(NOT-ENABLED) Before HSTS is Enabled Response Header looks like:
+<img width="1249" height="936" alt="image" src="https://github.com/user-attachments/assets/f7936e64-51a9-4bc7-9f10-4c056486074d" />
