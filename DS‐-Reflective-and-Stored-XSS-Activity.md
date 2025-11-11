@@ -14,3 +14,14 @@ Reflective XSS is a one-shot attack where the malicious code rides along with a 
 
 
 2. Screenshots of successful completion of Levels 2
+
+Before:
+<img width="1418" height="1594" alt="image" src="https://github.com/user-attachments/assets/eb4be533-8dfb-40b8-ba12-b82ea7693ae4" />
+
+
+Expected:
+<img width="1418" height="1594" alt="image" src="https://github.com/user-attachments/assets/3399f769-3f26-4d16-937d-2d9f693afc54" />
+
+Stored XSS Description:
+
+Stored XSS is a “plant it once, trigger many times” attack where the payload gets saved by the application—like in a comment, profile, or message—and is served to every viewer later, executing in their browsers whenever they load the affected page. Because the code persists on the server or data store, the attacker doesn’t need to keep sending links; any user who views that content runs the script, which can lead to widespread session hijacking, account takeover, or data exfiltration across many users
