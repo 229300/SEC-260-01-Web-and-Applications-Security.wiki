@@ -49,7 +49,7 @@ Teacher example:
 
 * Type: CREATE TABLE cats
 
-* Now I am prompted with a new arrow every time I hit Enter.  This signifies the separate lines: ->
+* Now I am prompted with a new arrow every time I hit Enter.  This signifies the separate lines: ->. Also the commas [,] are at the end of every line except the last.
 
 * With big gaps I'm using 3 spaces (they might not be necessary, one space may work)
 
@@ -92,6 +92,19 @@ Adding records into a table.  Use, an [INSERT...VALUES](http://dev.mysql.com/doc
 Teacher example:
 <img width="713" height="168" alt="image" src="https://github.com/user-attachments/assets/f5d5668a-8bd6-4047-863c-45a94adc6028" />
 
-When I do it, looks like:
+* Type: INSERT INTO cats ( name, owner, birth ) VALUES
+
+When complete mine looks like:
+<img width="581" height="161" alt="image" src="https://github.com/user-attachments/assets/b43ea545-1e77-4f82-9092-3e44fdd5199d" />
+
 
 ##### Note: See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
+
+Retrieving records from a table.  Use a [SELECT](http://dev.mysql.com/doc/refman/5.7/en/select.html) statement, and [*] to match all columns:
+
+Teacher example:
+<img width="734" height="301" alt="image" src="https://github.com/user-attachments/assets/e64e8cf4-1ce2-40b5-8407-c5db5cbe93cf" />
+
+* Type: SELECT * FROM cats;
+
+When complete mine looks like:
