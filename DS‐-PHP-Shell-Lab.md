@@ -57,5 +57,13 @@ Try other commands:
 
 ## Challenge 2 (20 Points):
 
-Build a PHP Web Shell with minimal "letters"
+Build a PHP Web Shell with minimal "letters":
 
+**/var/www/html is the default web directory for Apache in CentOS**
+
+* nano /var/www/html/chal2.php
+* Inside looks like:
+<img width="882" height="99" alt="image" src="https://github.com/user-attachments/assets/f66a550f-76c1-4f65-833e-cf4fe428e997" />
+
+* Navigate to http://10.0.17.151/chal2.php?_=system&__=cat%20/etc/passwd](http://your-server/chal2.php?_=system&__=cat%20/etc/passwd)\
+* Navigate to http://10.0.17.151/chal2.php?_=system&__=whoami 
