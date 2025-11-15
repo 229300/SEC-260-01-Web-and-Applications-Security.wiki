@@ -67,3 +67,19 @@ Looks like:
 
 ##### Note: Data types you can use in each column are explained in [Data Types](http://dev.mysql.com/doc/refman/5.7/en/data-types.html). [Using Primary Keys](http://dev.mysql.com/doc/refman/5.7/en/optimizing-primary-keys.html) explains the concept of a primary key. What follows a **# on each line is a comment, which is ignored by the mysql client**; see [Comment Syntax](http://dev.mysql.com/doc/refman/5.7/en/comments.html) for other comment styles.
 
+***
+
+Check if the table has been created with a [SHOW TABLES](http://dev.mysql.com/doc/refman/5.7/en/show-tables.html) statement:
+
+* Type: SHOW TABLES;
+
+Looks like:
+<img width="361" height="172" alt="image" src="https://github.com/user-attachments/assets/b79e942d-dbad-4d0d-8e0a-7ea64944401a" />
+
+[DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) shows information on all columns of a table:
+
+* Type: DESCRIBE cats;
+
+Looks like:
+<img width="624" height="234" alt="image" src="https://github.com/user-attachments/assets/a4f0a946-d9dc-4374-a02e-f0f1af903c83" />
+
