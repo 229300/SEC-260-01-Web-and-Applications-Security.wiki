@@ -192,3 +192,14 @@ Now Use [ALTER TABLE...DROP](http://dev.mysql.com/doc/refman/5.7/en/alter-table.
 
 Now looks like:
 <img width="648" height="301" alt="image" src="https://github.com/user-attachments/assets/0b86ff74-e97c-4e3d-81af-ba7900f393de" />
+
+***
+
+### How to exit
+
+To exit the MySQL or MariaDB prompt after using mysql -u root -p, you can use any of these commands:
+
+Type: 
+* exit
+* quit
+* \q
