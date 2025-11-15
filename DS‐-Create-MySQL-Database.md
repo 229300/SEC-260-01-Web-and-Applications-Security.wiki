@@ -43,6 +43,7 @@ Looks like:
 
 The **USE** statement tells MySQL to use **pets** as my current database for the next statements I type. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
 
+Teacher example:
 <img width="1370" height="272" alt="image" src="https://github.com/user-attachments/assets/d1fe54e7-5ebf-4948-b38d-72aa4c853579" />
 
 
@@ -75,6 +76,8 @@ Check if the table has been created with a [SHOW TABLES](http://dev.mysql.com/do
 
 Looks like:
 <img width="361" height="172" alt="image" src="https://github.com/user-attachments/assets/b79e942d-dbad-4d0d-8e0a-7ea64944401a" />
+***
+
 
 [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) shows information on all columns of a table:
 
@@ -82,4 +85,13 @@ Looks like:
 
 Looks like:
 <img width="624" height="234" alt="image" src="https://github.com/user-attachments/assets/a4f0a946-d9dc-4374-a02e-f0f1af903c83" />
+***
 
+Adding records into a table.  Use, an [INSERT...VALUES](http://dev.mysql.com/doc/refman/5.7/en/insert.html) statement:
+
+Teacher example:
+<img width="713" height="168" alt="image" src="https://github.com/user-attachments/assets/f5d5668a-8bd6-4047-863c-45a94adc6028" />
+
+When I do it, looks like:
+
+##### Note: See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
