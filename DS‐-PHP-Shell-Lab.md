@@ -21,9 +21,29 @@ Create the file /var/www/html/info.php:
 With the following syntax:
 <img width="149" height="73" alt="image" src="https://github.com/user-attachments/assets/8902d758-40b0-47d6-8722-c60717cce3e6" />
 
+Save and exit:
 * Control s
 * Control x
 
+Restart httpd:
+* sudo systemctl restart httpd
 
+On Kali -> http://10.0.17.151/info.php:
+* Displays default PHP config info:
+<img width="1415" height="848" alt="image" src="https://github.com/user-attachments/assets/7b65689a-8288-4b1b-9ace-63d4bd9f4c1f" />
 
+## Challenge 1 (80 Points): Build a simple PHP Shell that allows command execution through GET request:
 
+**/var/www/html is the default web directory for Apache in CentOS**
+
+* nano /var/www/html/chal1.php
+* Inside looks like:
+<img width="865" height="151" alt="image" src="https://github.com/user-attachments/assets/731b5612-bd87-4cc1-92dc-b0191ceeb5e6" />
+
+* Navigate to http://10.0.17.151/chal1.php?cmd=whoami
+* Navigate to http://10.0.17.151/chal1.php?cmd=cat%20/etc/passwd
+
+# Gives an 403 Forbidden - Seems to be due to mod_security
+
+* I went back to my github to comment out everything here:
+<img width="885" height="332" alt="image" src="https://github.com/user-attachments/assets/9f439068-a419-4b16-b058-014c4a46be83" />
