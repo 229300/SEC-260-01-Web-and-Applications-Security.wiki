@@ -43,11 +43,14 @@ Looks like:
 
 The **USE** statement tells MySQL to use **pets** as my current database for the next statements I type. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
 
+<img width="1370" height="272" alt="image" src="https://github.com/user-attachments/assets/d1fe54e7-5ebf-4948-b38d-72aa4c853579" />
+
+
 * Type: CREATE TABLE cats
 
-Now I am prompted with a new arrow every time I hit Enter.  This signifies the separate lines: ->
+* Now I am prompted with a new arrow every time I hit Enter.  This signifies the separate lines: ->
 
-With big gaps I'm using 3 spaces (they might not be necessary, one space may work)
+* With big gaps I'm using 3 spaces (they might not be necessary, one space may work)
 
 Looks like:
 <img width="464" height="204" alt="image" src="https://github.com/user-attachments/assets/b18ed403-b477-41ee-9d43-1bda5c0bae6f" />
@@ -56,4 +59,11 @@ Looks like:
 # If I create a table by mistake and want to delete it:
 * Type: DROP TABLE [blank];
 
-# It seems a table won't be created unless all the syntax is correct
+***
+
+# It seems a table won't be created unless all the syntax is correct which means if there's a mistake the table won't be created
+
+***
+
+##### Note: Data types you can use in each column are explained in [Data Types](http://dev.mysql.com/doc/refman/5.7/en/data-types.html). [Using Primary Keys](http://dev.mysql.com/doc/refman/5.7/en/optimizing-primary-keys.html) explains the concept of a primary key. What follows a **# on each line is a comment, which is ignored by the mysql client**; see [Comment Syntax](http://dev.mysql.com/doc/refman/5.7/en/comments.html) for other comment styles.
+
