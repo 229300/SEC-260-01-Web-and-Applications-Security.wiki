@@ -170,3 +170,25 @@ Looks like:
 Use [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) to check the result:
 
 * Type: DESCRIBE cats;
+
+Looks like:
+<img width="637" height="247" alt="image" src="https://github.com/user-attachments/assets/30f9d464-b4a2-4521-b484-63a635710ab4" />
+
+***
+
+[SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement, which provides even more details on the table:
+
+* Type: SHOW CREATE TABLE cats\G
+
+Should look like:
+<img width="734" height="266" alt="image" src="https://github.com/user-attachments/assets/751355ea-88ef-4a74-9eb8-3f5acce466f3" />
+
+
+***
+
+Now Use [ALTER TABLE...DROP](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) to **delete** a column:
+
+* Type: ALTER TABLE cats DROP gender;
+
+Now looks like:
+<img width="648" height="301" alt="image" src="https://github.com/user-attachments/assets/0b86ff74-e97c-4e3d-81af-ba7900f393de" />
