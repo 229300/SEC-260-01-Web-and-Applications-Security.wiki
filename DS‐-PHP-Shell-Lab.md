@@ -47,3 +47,15 @@ On Kali -> http://10.0.17.151/info.php:
 
 * I went back to my github to comment out everything here:
 <img width="885" height="332" alt="image" src="https://github.com/user-attachments/assets/9f439068-a419-4b16-b058-014c4a46be83" />
+
+Now **http://10.0.17.151/chal1.php?cmd=cat%20/etc/passwd** displays:
+<img width="1418" height="1070" alt="image" src="https://github.com/user-attachments/assets/d44fb331-3e73-4a17-a540-a1d15e037a6a" />
+
+Try other commands:
+* <img width="1388" height="198" alt="image" src="https://github.com/user-attachments/assets/617667ce-a3ae-444c-8715-89c7711870e5" />
+* <img width="1407" height="224" alt="image" src="https://github.com/user-attachments/assets/cb4ff780-23c6-45a3-bd74-5fedc6d2830a" />
+
+## Challenge 2 (20 Points):
+
+Build a PHP Web Shell with minimal "letters"
+
