@@ -1,5 +1,5 @@
 ## Basic Operations with MySQL
-Log into your MySQL Server:
+Logging into my MySQL Server:
 
 * Type: mysql -u root -p
 
