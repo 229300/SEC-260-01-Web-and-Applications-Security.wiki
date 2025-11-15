@@ -136,5 +136,9 @@ Looks like:
 
 
 ***
+
+#### To add the cat "Freya" back to your cats table after deleting it, use the INSERT INTO statement in MariaDB
+
 Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTER clause to specify the location of the new column:
 
+* Type: ALTER TABLE cats ADD gender CHAR(1) AFTER name;
