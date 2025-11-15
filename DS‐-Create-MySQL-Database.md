@@ -41,5 +41,19 @@ Change the Database (to pets):
 Looks like:
 <img width="254" height="61" alt="image" src="https://github.com/user-attachments/assets/4ee0cb38-0bfc-488d-b6c4-3fb3585d45cc" />
 
-The **USE** statement tells MySQL to use **pets** as the default database for subsequent statements. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
+The **USE** statement tells MySQL to use **pets** as my current database for the next statements I type. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
 
+* Type: CREATE TABLE cats
+
+Now I am prompted with a new arrow every time I hit Enter.  This signifies the separate lines: ->
+
+With big gaps I'm using 3 spaces (they might not be necessary, one space may work)
+
+Looks like:
+<img width="464" height="204" alt="image" src="https://github.com/user-attachments/assets/b18ed403-b477-41ee-9d43-1bda5c0bae6f" />
+
+
+# If I create a table by mistake and want to delete it:
+* Type: DROP TABLE [blank];
+
+# It seems a table won't be created unless all the syntax is correct
