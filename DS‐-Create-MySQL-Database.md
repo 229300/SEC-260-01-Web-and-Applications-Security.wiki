@@ -30,8 +30,16 @@ Looks like:
 Check if the database has been created:
 * Type: SHOW DATABASES;
 
-Looks like:
+Now looks like:
 <img width="305" height="219" alt="image" src="https://github.com/user-attachments/assets/f3627116-7f8d-43be-9f41-bb0af24365b0" />
 
-Creating a table inside a database.  First, pick the database in which you want to create the table with a [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement
+Creating a table inside a database.  First, pick the database in which you want to create the table with a [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement:
+
+Change the Database (to pets):
+* Type: USE pets
+
+Looks like:
+<img width="254" height="61" alt="image" src="https://github.com/user-attachments/assets/4ee0cb38-0bfc-488d-b6c4-3fb3585d45cc" />
+
+The **USE** statement tells MySQL to use **pets** as the default database for subsequent statements. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
 
