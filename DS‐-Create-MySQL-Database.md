@@ -137,8 +137,22 @@ Looks like:
 
 ***
 
-#### To add the cat "Freya" back to your cats table after deleting it, use the INSERT INTO statement in MariaDB
+#### To add the cat "Freya" back to my cats table after deleting it, use the INSERT INTO statement in MariaDB.  Since my table’s ID column is set to auto-increment, I don't need to specify the ID value. It will be automatically assigned the next available number, being 4 (I believe).
+
+Research: 
+<img width="1337" height="549" alt="image" src="https://github.com/user-attachments/assets/230d9672-7bf0-4e1a-a883-4294a968db13" />
+
+
+#### But in my case Freya was cat number 2 and I want it to return as such.  
+
+Research:
+<img width="1386" height="623" alt="image" src="https://github.com/user-attachments/assets/634aeeff-cbad-4db6-ba6d-a47521562b24" />
+
+***
+
+
 
 Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTER clause to specify the location of the new column:
 
 * Type: ALTER TABLE cats ADD gender CHAR(1) AFTER name;
+
