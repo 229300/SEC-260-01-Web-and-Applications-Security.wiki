@@ -148,6 +148,12 @@ Research:
 Research:
 <img width="1386" height="623" alt="image" src="https://github.com/user-attachments/assets/634aeeff-cbad-4db6-ba6d-a47521562b24" />
 
+Check back:
+* Type: SELECT * FROM cats;
+
+Should look like:
+<img width="949" height="470" alt="image" src="https://github.com/user-attachments/assets/59af9b73-be02-4d87-83df-0398c8fc2a99" />
+
 ***
 
 
@@ -156,3 +162,11 @@ Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev
 
 * Type: ALTER TABLE cats ADD gender CHAR(1) AFTER name;
 
+Looks like:
+<img width="571" height="103" alt="image" src="https://github.com/user-attachments/assets/dfd9a689-ea73-4219-a6a9-fadd61e088c7" />
+
+
+***
+Use [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) to check the result:
+
+* Type: DESCRIBE cats;
