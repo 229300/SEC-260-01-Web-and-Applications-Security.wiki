@@ -99,6 +99,8 @@ When complete mine looks like:
 
 
 ##### Note: See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
+***
+
 
 Retrieving records from a table.  Use a [SELECT](http://dev.mysql.com/doc/refman/5.7/en/select.html) statement, and [*] to match all columns:
 
@@ -108,3 +110,31 @@ Teacher example:
 * Type: SELECT * FROM cats;
 
 When complete mine looks like:
+<img width="354" height="212" alt="image" src="https://github.com/user-attachments/assets/a5300716-c2fd-4e4e-85e7-2750b0fd0fb4" />
+***
+
+To select specific columns and rows by a certain condition using the WHERE clause:
+
+* Type: SELECT name FROM cats WHERE owner = 'Charlie';
+
+Should look like:
+<img width="560" height="181" alt="image" src="https://github.com/user-attachments/assets/5e0dba3c-90cd-4bb7-a3c1-97712f4e9951" />
+***
+
+Deleting a record from a table.  Use a [DELETE](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
+
+* Type: DELETE FROM cats WHERE name= 'Freya';
+
+Looks like:
+<img width="481" height="93" alt="image" src="https://github.com/user-attachments/assets/3384cd52-76f2-467c-8d74-a68cec4eb360" />
+
+
+* Type: SELECT * FROM cats;
+
+Looks like:
+<img width="361" height="196" alt="image" src="https://github.com/user-attachments/assets/2f57ff23-9ed6-446a-b5c7-a11e6ba2bcfd" />
+
+
+***
+Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTER clause to specify the location of the new column:
+
