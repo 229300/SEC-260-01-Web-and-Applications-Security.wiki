@@ -32,3 +32,14 @@ Once I'm in, it looks like:
 
 
 ## Challenge 1 - Cat birthday lookup form and script
+For this challenge, I will create an html form to look up a cat's birthday from my **'pets'** database.  
+
+To do this, I must create two files in my **/var/www/html** directory:
+
+1. **birthday.html: this file has the form that I can browse to and enter a cat's name**
+* Type: nano birthday.html
+* <img width="502" height="343" alt="{341E2355-E20D-498D-83FC-FE27F2D33184}" src="https://github.com/user-attachments/assets/d5e8542d-0126-4dee-9d50-c6db98b0ae68" />
+
+
+* **birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database**
+
