@@ -34,7 +34,7 @@ Once I'm in, it looks like:
 ## Challenge 1 - Cat birthday lookup form and script
 For this challenge, I will create an html form to look up a cat's birthday from my **'pets'** database.  
 
-To do this, I must create two files in my **/var/www/html** directory:
+To do this, I must exit (type: exit) **MariaDB** and create two files in my **/var/www/html** directory:
 
 1. **birthday.html: this file has the form that I can browse to and enter a cat's name**
 * Type: nano birthday.html
