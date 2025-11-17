@@ -39,6 +39,9 @@ To do this, I must exit (type: exit) **MariaDB** and create two files in my **/v
 1. **birthday.html: this file has the form that I can browse to and enter a cat's name**
 * Type: nano birthday.html
 * <img width="502" height="343" alt="{341E2355-E20D-498D-83FC-FE27F2D33184}" src="https://github.com/user-attachments/assets/d5e8542d-0126-4dee-9d50-c6db98b0ae68" />
+* Mine looks like: 
+<img width="747" height="235" alt="{DCE7D1F0-7A4B-44C1-B9BD-548D734C1509}" src="https://github.com/user-attachments/assets/d73fd73d-6ec2-4037-9499-31fa6fab21e2" />
+
 
 
 * **birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database**
