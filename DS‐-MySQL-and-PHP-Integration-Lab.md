@@ -44,5 +44,16 @@ To do this, I must exit (type: exit) **MariaDB** and create two files in my **/v
 
 
 
-* **birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database**
+2. **birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database**
+
+* Type: nano birthday.php
+* Follow Teacher example:
+<img width="1618" height="1600" alt="image" src="https://github.com/user-attachments/assets/c62b05de-0ff8-457d-9075-c75ec3568eb6" />
+* Mine looks like:
+<img width="1570" height="1624" alt="image" src="https://github.com/user-attachments/assets/7bf7786b-decd-4058-ae60-caa66050e4fd" />
+* Successful Lookup:
+<img width="581" height="202" alt="image" src="https://github.com/user-attachments/assets/03ddaf06-0f8c-4e54-aec5-1a96e9c69668" />
+
+
+
 
