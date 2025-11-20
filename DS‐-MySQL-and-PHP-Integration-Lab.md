@@ -20,7 +20,7 @@ Looks like:
 * GRANT ALL PRIVILEGES ON pets.* To 'daniel'@'localhost' IDENTIFIED BY '[in phone notes]';
 
 Looks like: 
-<img width="872" height="46" alt="{7BDAD1B2-E6C4-4110-83E8-1C03EBF9CC02}" src="https://github.com/user-attachments/assets/5d9fe407-b4ea-4c4d-bfbb-c23418ec22be" />
+<img width="1574" height="84" alt="image" src="https://github.com/user-attachments/assets/e9bc8dea-c8b2-44a3-9603-e9cef204724b" />
 
 5. Exit MySQL **(type: exit)** and then log back in as my new user **(mysql -u user -p)** to verify the account works and that I can access the pets database.
 * Type: mysql -u daniel -p
