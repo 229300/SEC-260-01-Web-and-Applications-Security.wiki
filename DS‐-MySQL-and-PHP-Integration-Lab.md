@@ -53,7 +53,34 @@ To do this, I must exit (type: exit) **MariaDB** and create two files in my **/v
 <img width="1570" height="1624" alt="image" src="https://github.com/user-attachments/assets/7bf7786b-decd-4058-ae60-caa66050e4fd" />
 * Successful Lookup:
 <img width="581" height="202" alt="image" src="https://github.com/user-attachments/assets/03ddaf06-0f8c-4e54-aec5-1a96e9c69668" />
+***
 
+
+## Challenge 2
+1. It is easiest to modify the birthday page/script for this challenge so make copies of birthday.html and birthday.php as owner.html and owner.php
+* cd /var/www/html
+* sudo cp birthday.html owner.html
+* sudo cp birthday.php owner.php
+
+***
+
+##### You can also copy multiple files at once: 
+##### sudo cp /var/www/html/birthday.html /var/www/html/owner.html
+##### sudo cp /var/www/html/birthday.php /var/www/html/owner.php
+***
+
+
+
+2. Modify owner.html so that the form asks for owner's last name and then calls owner.php / In addition to the text changes, update name="name" to name="owner" for the input box.
+* nano owner.html
+
+
+
+
+3. Modify owner.php so it looks up and displays the cat record for that owner.
+* The POST parameter is now called "owner"
+* Update the echo line to have the different fields from the database display for the cat's record.
+* "</br>" adds a line break if you want them on different lines.
 
 
 
