@@ -71,16 +71,51 @@ To do this, I must exit (type: exit) **MariaDB** and create two files in my **/v
 
 
 
-2. Modify owner.html so that the form asks for owner's last name and then calls owner.php / In addition to the text changes, update name="name" to name="owner" for the input box.
+2. Modify owner.html so that the form asks for owner's last name and then **calls owner.php** / In addition to the text changes, **update name="name" to name="owner"** for the input box.
 * nano owner.html
+* When done script looks like:
+<img width="817" height="293" alt="image" src="https://github.com/user-attachments/assets/d1f75332-cf48-456f-88c4-2dfce05bc853" />
+* Control s
+* Control x
+* Successful lookup:
+<img width="531" height="185" alt="image" src="https://github.com/user-attachments/assets/d47ee5ac-338c-4c10-9d03-f5ed63bfd3c9" />
+
 
 
 
 
 3. Modify owner.php so it looks up and displays the cat record for that owner.
+
 * The POST parameter is now called "owner"
 * Update the echo line to have the different fields from the database display for the cat's record.
-* "</br>" adds a line break if you want them on different lines.
+* <img width="118" height="45" alt="image" src="https://github.com/user-attachments/assets/1ec3e50d-5bb9-4a05-bc8d-c98934e5f6db" /> adds a line break if you want them on different lines.
+
+* Complete script looks like:
+<img width="1453" height="1624" alt="image" src="https://github.com/user-attachments/assets/c250a3ac-8f22-4ddd-a1e3-f9baf942528c" />
+
+* Successful lookup: 
+<img width="541" height="194" alt="image" src="https://github.com/user-attachments/assets/11dffbbd-44c3-4e00-875c-34c99d1cbac3" />
+
+
+## Challenge 3 - SQL Injection
+
+The forms and scripts we have created are vulnerable to SQL injection!  The challenge is to see if you can display all cat's birthdays (birthdate form) and/or records (owner form) using SQL injection.
+
+Hints:
+
+The key is closely reviewing the "$query = syntax" section.  Spend some time writing out what the query would look like as it is passed to the database.
+
+You will want to add an OR statement to the WHERE clause that is always true.
+
+Pay attention to the single quotes!
+
+
+Reasoning: 
+* <img width="1416" height="1276" alt="image" src="https://github.com/user-attachments/assets/ea714775-5b59-477f-98cb-e19928030de3" />
+* 
+<img width="1387" height="821" alt="image" src="https://github.com/user-attachments/assets/216ec656-6836-4ccd-9a9a-fe4a639bcda4" />
+
+* Mine: After typing ' OR '1'='1 it does in fact list all cats:
 
 
 
