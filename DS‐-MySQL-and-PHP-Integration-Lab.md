@@ -112,10 +112,20 @@ Pay attention to the single quotes!
 
 Reasoning: 
 * <img width="1416" height="1276" alt="image" src="https://github.com/user-attachments/assets/ea714775-5b59-477f-98cb-e19928030de3" />
-* 
-<img width="1387" height="821" alt="image" src="https://github.com/user-attachments/assets/216ec656-6836-4ccd-9a9a-fe4a639bcda4" />
+* <img width="1387" height="821" alt="image" src="https://github.com/user-attachments/assets/216ec656-6836-4ccd-9a9a-fe4a639bcda4" />
+* <img width="1373" height="641" alt="image" src="https://github.com/user-attachments/assets/dff7ff40-acec-4801-9c52-85315e01a19a" />
 
+
+On birthday.html:
 * Mine: After typing ' OR '1'='1 it does in fact list all cats:
+<img width="558" height="160" alt="image" src="https://github.com/user-attachments/assets/6da7362e-3327-41ac-9368-1d04d806e5fa" />
+
+On owner.html:
+* Type: ' OR '1'='1 (it does in fact list all owners):
+<img width="544" height="316" alt="image" src="https://github.com/user-attachments/assets/7ed64dc0-b2b1-4937-a4a0-0fdff2b17b49" />
+* Successful SQL Injection: <img width="549" height="317" alt="image" src="https://github.com/user-attachments/assets/fa4990c2-2d0c-43db-b8da-9f08f71ca0ee" />
+
+
 
 
 
