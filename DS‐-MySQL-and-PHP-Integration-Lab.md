@@ -10,7 +10,7 @@
 * Mine:  CREATE USER 'daniel'@'localhost' IDENTIFIED BY '[in phone notes]';
 
 Looks like: 
-<img width="708" height="49" alt="{A132B619-190C-4E80-B888-DB44F9FF5875}" src="https://github.com/user-attachments/assets/981e14be-fe65-40e7-bb88-ce8f1f536e95" />
+<img width="812" height="92" alt="image" src="https://github.com/user-attachments/assets/1f816d4b-06f4-4cef-a65a-22e3301650f5" />
 
 
 4. Next:
